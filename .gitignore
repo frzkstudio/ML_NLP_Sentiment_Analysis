@@ -1,0 +1,12 @@
+# Local API configuration and downloaded datasets
+.env
+.env.*
+token*.json
+*credentials*.json
+*secret*.json
+*.key
+*.pem
+*.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
